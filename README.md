@@ -7,8 +7,8 @@ A Python utility for reading LAMMPS dump files (molecular dynamics simulations.)
 - Dynamic atomic property extraction
 
 # Requirements
--Python3
--numpy
+- Python3
+- numpy
 
 # License
 - This utility is distributed under the MIT License
